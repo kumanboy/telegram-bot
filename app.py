@@ -83,7 +83,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     reply_kb = ReplyKeyboardMarkup(kb, resize_keyboard=True, one_time_keyboard=True)
 
     welcome_text = (
-        "Assalom aleykum, hurmatli o'quvchi  Sardor Toshmuhammadovning murojatlarni qabul qilish "
+        "Assalomu aleykum, hurmatli o'quvchi Sardor Toshmuhammadovning murojaatlarni qabul qilish "
         "botiga xush kelibsiz, murojaat va shikoyatlaringiz bo'lsa qoldirishingiz mumkin.\n\n"
         "Iltimos, telefon raqamingizni yuboring."
     )
